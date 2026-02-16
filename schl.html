@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Guardian & MRM Study Zone</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; background: #eef2f3; }
+        
+        /* উন্নত নেভিগেশন */
+        .sidebar { width: 100%; background: #1e3c72; color: white; padding: 15px; text-align: center; position: sticky; top: 0; z-index: 100; }
+        .sidebar h2 { font-size: 1.2rem; margin-bottom: 10px; color: #ffcc00; }
+        
+        .menu-container { display: flex; overflow-x: auto; gap: 10px; padding: 5px; scrollbar-width: none; }
+        .menu-container a { background: rgba(255,255,255,0.1); color: white; padding: 8px 15px; border-radius: 20px; text-decoration: none; font-size: 0.9rem; white-space: nowrap; transition: 0.3s; }
+        .menu-container a:hover { background: #ffcc00; color: #1e3c72; }
+
+        /* কার্ড ডিজাইন */
+        .content { padding: 15px; }
+        .stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 20px; }
+        .stat-card { background: white; padding: 15px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); text-align: center; border-bottom: 4px solid #1e3c72; }
+        .stat-card h3 { font-size: 0.8rem; color: #666; }
+        .stat-card p { font-size: 1.2rem; font-weight: bold; color: #1e3c72; margin-top: 5px; }
+
+        /* টেবিল ডিজাইন */
+        .table-container { background: white; border-radius: 12px; padding: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); overflow-x: auto; }
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        th { background: #f8f9fa; color: #333; padding: 12px; text-align: left; font-size: 0.9rem; border-bottom: 2px solid #dee2e6; }
+        td { padding: 12px; border-bottom: 1px solid #eee; font-size: 0.85rem; }
+        
+        .status-badge { padding: 4px 8px; border-radius: 12px; font-size: 0.75rem; color: white; }
+        .paid { background: #27ae60; }
+        .due { background: #e67e22; }
+
+        /* এডিট বাটন */
+        .edit-fab { position: fixed; bottom: 20px; right: 20px; background: #ffcc00; width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 10px rgba(0,0,0,0.3); text-decoration: none; font-size: 1.5rem; color: #1e3c72; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>দ্যা গার্ডিয়ান & MRM ড্যাশবোর্ড</h2>
+        <div class="menu-container">
+            <a href="#">🏠 হোম</a>
+            <a href="#">🎓 ছাত্র (৪২)</a>
+            <a href="#">👨‍🏫 শিক্ষক</a>
+            <a href="#">💰 বেতন</a>
+            <a href="#">📅 রুটিন</a>
+        </div>
+    </div>
+
+    <div class="content">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>মোট ছাত্র</h3>
+                <p>৪২ জন</p>
+            </div>
+            <div class="stat-card">
+                <h3>আজকের কালেকশন</h3>
+                <p>৳ ৩,৫০০</p>
+            </div>
+        </div>
+
+        <div class="table-container">
+            <h3 style="margin-bottom: 10px; color: #1e3c72;">সাম্প্রতিক বেতন আপডেট</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>রোল</th>
+                        <th>নাম</th>
+                        <th>অবস্থা</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>১০১</td>
+                        <td>জারিফ আহমেদ</td>
+                        <td><span class="status-badge paid">পরিশোধিত</span></td>
+                    </tr>
+                    <tr>
+                        <td>১০২</td>
+                        <td>সুমাইয়া আক্তার</td>
+                        <td><span class="status-badge due">বাকি</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <a href="#" class="edit-fab">+</a>
+
+</body>
+</html>
